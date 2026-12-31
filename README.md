@@ -3,7 +3,9 @@
   <img src="banner.svg" alt="banner" width="100%"/>
 </div>
 
-<p>Atualmente, sou desenvolvedor back-end focado em otimizações de sistemas e construção de aplicações de interface web, usando linguagens como Python com Django, além disso, estou no 4 período de Engenharia de Software na Universidade Estácio de Sá</p>
+<p>Estudante de Engenharia de Software, em busca do primeiro estágio em desenvolvimento back-end.
+
+Há mais de um ano estudo e construo projetos com Python, Django e FastAPI. Meu projeto mais completo é uma API REST para pequenos comércios, com autenticação JWT, controle de acesso por papéis (dono e funcionário), senhas protegidas com hash Argon2 e testes automatizados com pytest.</p>
 
 
 ###
